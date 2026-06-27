@@ -1,0 +1,10 @@
+# Virtual environments
+pandas3d_env/
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
